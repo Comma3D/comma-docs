@@ -2,6 +2,15 @@
 
 Short notes for Package Manager users.
 
+## [26.2.4] - 2026-11-29
+
+- Attribute Manager: the Properties panel groups parameters by property set (Pset). Click a band to open or close it; ⊞ ⊟ open or close all; Psets ▾ chooses which sets show.
+- Attribute Manager: Psets ▾ in the table shows or hides the columns of a property set.
+- Attribute Manager: column headers show the underscore in names such as Pset_WallCommon.
+- IFC import: shared geometry from the xBIM engine comes back as blocks.
+- Model.html: the structure tree can show Groups (IfcGroup, systems, zones).
+- Model.html: Properties has Psets ▾ and ⊞ ⊟; Open IFC and Save start in the same folder (Edge, Chrome).
+
 ## [26.2.3] - 2026-11-24
 
 - Attribute Manager: scrolling sideways with a picklist no longer closes Rhino.
