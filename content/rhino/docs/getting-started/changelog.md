@@ -9,6 +9,17 @@ Report a new problem on [Issues](https://github.com/Comma3D/comma-docs/issues?q=
 
 Short notes for Package Manager users.
 
+## [26.2.5] - 2026-12-05
+
+- Attribute Manager: new Rules… fills values by condition for the whole model, with a preview before anything changes. Values can be text with `{Key}` or `{Layer:-1}`, geometry, or a formula as in Excel (`left`, `mid`, `split`, `replace`, `if`, `text` and more).
+- Attribute Manager: long rule lists fold into groups (`Main/Sub`); a box in the header turns every rule on or off, and you can select several rules and tick one.
+- Attribute Manager: a picklist can carry rules. Copy a picklist rule to change it, and Save picklist… writes the picklist with its rules, so one Excel file and one JSON file are enough for a customer.
+- Attribute Manager: Filter… keeps the rows that match a condition (And/Or, brackets, saved by name); click a column header to sort; Group by Color (display).
+- Visibility: Edit… builds a condition filter, saved by name; click a column header to sort.
+- Visibility: Hide and Isolate with no row selected now act on the rows shown.
+- Model.html: Filter… with the same condition filter; Colour by repeats its colours instead of turning grey after 20 values.
+- IFC install: installs only the package versions CommaRh was tested with and checks every file. IFC import and export run Python isolated and warn when the installed packages differ.
+
 ## [26.2.4] - 2026-11-29
 
 - Attribute Manager: the Properties panel groups parameters by property set (Pset). Click a band to open or close it; ⊞ ⊟ open or close all; Psets ▾ chooses which sets show.
