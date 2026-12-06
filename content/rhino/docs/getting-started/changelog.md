@@ -9,6 +9,16 @@ Report a new problem on [Issues](https://github.com/Comma3D/comma-docs/issues?q=
 
 Short notes for Package Manager users.
 
+## [26.2.6] - 2026-12-06
+
+- Attribute Manager: new Score tab shows how much of the picklist is filled, by class, group and parameter. Click a line to select those objects in Rhino.
+- Attribute Manager: Check rules finds values that differ from a rule, cells a rule would fill, clashes and values not in the list. Nothing is changed.
+- Attribute Manager: the ? buttons open step-by-step guides for the picklist and for Rules.
+- Attribute Manager: the Rules dialog is simpler; New, Copy, Move and Delete are in the right-click menu. Suggest is gone.
+- Model.html: Picklist › Score… shows the same score.
+- New command icons and a lighter commaMenu.
+
+
 ## [26.2.5] - 2026-12-05
 
 - Attribute Manager: new Rules… fills values by condition for the whole model, with a preview before anything changes. Values can be text with `{Key}` or `{Layer:-1}`, geometry, or a formula as in Excel (`left`, `mid`, `split`, `replace`, `if`, `text` and more).
