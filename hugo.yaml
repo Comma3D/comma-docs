@@ -31,7 +31,7 @@ menu:
       pageRef: /revit
       weight: 4
     - identifier: cad
-      name: AutoCAD
+      name: CommaCad
       pageRef: /cad
       weight: 5
     - identifier: issues
