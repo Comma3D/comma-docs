@@ -2,6 +2,13 @@
 
 Short notes for Package Manager users.
 
+## [26.2.7] - 2026-12-20
+
+- License: activating another Comma app (CommaCad, CommaRvt, CommaTs) on the same computer no longer asks CommaRh for its key again. Each app keeps its own key; your current key is kept on first start.
+- License Manager (commaRegister): the License key box shows the key in use, greyed out. Remove clears only the CommaRh key; then you can activate a new one.
+- IFC export: the last command-line line is the path of the exported file.
+- IFC export no longer shows up in Undo.
+
 ## [26.2.6] - 2026-12-06
 
 - Attribute Manager: new Score tab shows how much of the picklist is filled, by class, group and parameter. Click a line to select those objects in Rhino.
