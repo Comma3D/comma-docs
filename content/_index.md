@@ -7,7 +7,7 @@ layout: hextra-home
 
 <div class="hx:mb-12">
 {{< hextra/hero-subtitle >}}
-  Plugins for Rhino, Grasshopper, Tekla Structures, and Revit.&nbsp;<br class="hx:sm:block hx:hidden" />
+  Plugins for Rhino, Grasshopper, Tekla Structures, Revit, and AutoCAD.&nbsp;<br class="hx:sm:block hx:hidden" />
   Guides, install steps, and issue tracking in one place.
 {{< /hextra/hero-subtitle >}}
 </div>
@@ -22,4 +22,5 @@ layout: hextra-home
   {{< hextra/feature-card title="CommaGh" subtitle="Grasshopper components, Script Organizer and Container. Install steps and a page per component." link="grasshopper/" >}}
   {{< hextra/feature-card title="CommaTs" subtitle="Tekla Structures model, drawing and rebar plugins. Install steps and one page per tool." link="tekla/" >}}
   {{< hextra/feature-card title="CommaRvt" subtitle="Model checks, drawing exports, and coordination tools for Revit." link="revit/" >}}
+  {{< hextra/feature-card title="CommaCad" subtitle="AutoCAD 2025 to 2027 layer, dimension, curve, and view tools. Download the installer." link="cad/" >}}
 {{< /hextra/feature-grid >}}
