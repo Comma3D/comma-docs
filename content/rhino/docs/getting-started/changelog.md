@@ -9,6 +9,16 @@ Report a new problem on [Issues](https://github.com/Comma3D/comma-docs/issues?q=
 
 Short notes for Package Manager users.
 
+## [26.3.0] - 2026-12-23
+
+- New uSectionDrawing (commaMenu › Drafting): sections, plans and elevations of your model with everything behind the cut, hatches, levels, dimensions and a title block. Save as PDF, DXF, Rhino or SVG, or insert the drawing in Rhino.
+- uSectionDrawing leaves out the mesh lines of pipes, cables and other curved parts, so the drawing stays clean.
+- uSectionDrawing can show hidden parts, such as piles below a slab, as dashed lines.
+- uSectionDrawing can cut along a curve, such as a road axis, and lays the section out flat with stations. Heights can be drawn larger than lengths.
+- 2D levels are now saved on objects as `u2DLevel`. Old levels are still read.
+- uSectionDrawing is also a Windows program: after the update, start Rhino once and find it in the Start menu. It opens .3dm and .ifc files without Rhino and uses your CommaRh license.
+- License: you get a message when Windows does not let CommaRh save the key; your previous key stays.
+
 ## [26.2.7] - 2026-12-20
 
 - License: activating another Comma app (CommaCad, CommaRvt, CommaTs) on the same computer no longer asks CommaRh for its key again. Each app keeps its own key; your current key is kept on first start.

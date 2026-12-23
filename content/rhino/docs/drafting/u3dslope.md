@@ -1,6 +1,6 @@
 ---
 title: u3dSlope
-weight: 14
+weight: 15
 aliases:
   - /help/u3dslope/
 ---

@@ -1,6 +1,6 @@
 ---
 title: uMergeHatch
-weight: 4
+weight: 5
 aliases:
   - /help/umergehatch/
 ---

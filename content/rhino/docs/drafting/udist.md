@@ -1,6 +1,6 @@
 ---
 title: uDist
-weight: 5
+weight: 6
 aliases:
   - /help/udist/
 ---
