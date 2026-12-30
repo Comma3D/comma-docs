@@ -2,6 +2,29 @@
 
 Short notes for Package Manager users.
 
+## [26.3.1] - 2026-12-30
+
+- Attribute Manager: Rhino no longer closes when you open another file or delete objects while the window is open.
+- Attribute Manager: the table empties when you open another file in the same Rhino window. Press Sync to read the new file. Press Set before you open another file: edits that were not Set are lost.
+- Object panel and Select Similar: Rhino no longer closes when a selected object was deleted.
+- Layer setup: linetypes that are missing in the file are now created. For rows saved in an older version, open a file that has the linetype, press Get and save once.
+- Animation: joints and snapped objects stay in place in the exported video, camera keys look at their target, and players show the right colours.
+- Animation: saving another file with the panel open no longer replaces its animation.
+- Your saved setups (layers, attributes, rules, filters, moves, Quick Tools) are no longer lost when their file is damaged. Comma keeps the damaged file with the ending .bad and tells you where it is.
+- uMeshPatch no longer freezes Rhino with a small edge length: it follows the units of the file, shows how many vertices you will get, refuses meshes that are too large, and Esc stops it. It is also much faster.
+- uMeshPatch makes a patch for every closed boundary you select, keeps all corners, and DeleteInput only removes the boundaries that were patched.
+- uMeshPatch can make a NURBS surface (Output = Nurbs) that follows the boundary within a tolerance you set.
+- New uNurbsPatch (commaMenu › Surface): one NURBS surface through a closed boundary of curves and surface edges. It follows the boundary within a tolerance you set, can join the neighbouring surfaces smoothly (Tangency or Curvature), can pass through points, and shows a preview before you create it.
+- uMeshToNurbs recognises round parts much better: bolts, pipes, bends, cones and rounded plates become clean surfaces, and nuts keep their six sides. Each result is compared with the mesh first. The command line tells how many results are approximate (up to 0.5 mm, or the rounding of the file).
+- uMeshToNurbs turns bridge decks, barriers and corridors into smooth faces along their line.
+- uFindCreateBlock finds more copies: also those whose faces are cut into other triangles.
+- Object panel, Select Similar: the new row "Same shape, any position" finds every copy of a part, moved or rotated. It is ticked by default for solids and meshes. Selecting by radius no longer selects lines.
+- uMeshOutline shows holes (Holes = No for the old result), draws circles and arcs, joins parts less than 1 mm apart, puts the outline on the plane you chose, and also takes blocks and SubD. It is several times faster on large models.
+- uSmoothPolySrf is simpler: select a corridor solid, a deck or a barrier and press Enter. It finds the profile by itself, checks every result against the source, keeps names and IFC data, and selects the objects it could not do. The Line and Curve modes are gone, use uCombineNurbs for them. Macros that set the old options need a change.
+- uSectionDrawing keeps several drawings of one model in a list, each with its own cut, scale, paper and dimensions. The list stays on your computer, not in the Rhino file.
+- uSectionDrawing: plans show section marks (A-A with the sheet number). Click two points on a plan to make a section, or add a whole series at equal distances or along a curve by station.
+- uSectionDrawing saves all ticked drawings at once: one PDF with a page each, or side by side in DXF and Rhino.
+
 ## [26.3.0] - 2026-12-23
 
 - New uSectionDrawing (commaMenu › Drafting): sections, plans and elevations of your model with everything behind the cut, hatches, levels, dimensions and a title block. Save as PDF, DXF, Rhino or SVG, or insert the drawing in Rhino.

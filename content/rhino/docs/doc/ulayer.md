@@ -36,4 +36,4 @@ Opens the Comma Layer dock panel, or closes it when it is already open. The pane
 | Setup | Button | Opens Comma Layer Setup: Show, Map, Nickname, Layer Name, Color, Linetype, Print Width, plus presets, Get, Bake, Search, templates and JSON import/export. |
 | Advance | Flyout | Lists uMergeLayer, uReNameLayer, uBlockToLayer, uFindMainLayer, uApplyColorMap and Setup. |
 
-The button layers, colors and presets are stored per user, so the same panel layout is available in every document.
+The button layers, colors and presets are stored per user, so the same panel layout is available in every document. A linetype that the file does not have is created. Rows saved before version 26.3.1 need `Get` once, in a file that has the linetype, then save.

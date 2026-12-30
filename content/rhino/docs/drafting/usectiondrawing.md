@@ -41,6 +41,20 @@ Parts smaller than 0.6 mm on paper are left out; change this in the drawing opti
 
 Along a curve, the depth ends at the centre of the tightest bend on the side you look at. The drawing then says how far it goes.
 
+#### Several drawings
+
+The list **Drawings** at the left holds all drawings of the model. Each one keeps its own cut, depth, scale, paper, hidden layers, dimensions and title. Colours and the layer mapping are the same for all.
+
+1. Click `+` for a new drawing, then choose its cut. The other drawings stay as they are. `Duplicate` also copies the dimensions.
+2. Click a drawing in the list, or its name in the 3D view, to open it. Double-click it in the list to rename it, drag it to sort. Upright sections get the letters A-A, B-B and so on by themselves.
+3. On a plan, click `Section on this plan` (S), then where the section starts, where it ends and the side to look at.
+4. With `Several sections`, add parallel sections at equal distances. When the open section belongs to a curve, such as a road axis, they are square to the curve, one at each station.
+5. Tick the drawings to save and choose `Ticked drawings` next to Save. PDF gets one page for each drawing. In DXF and Rhino they stand side by side at 1:1; in Rhino each is a group with its title below.
+
+Plans show where the other sections cut: the letter, the number of the sheet and an arrow the way the section looks. The marks follow the sections. Double-click a mark to open its section. `Section marks` turns them off.
+
+The list is kept on this computer for each file name. It is not stored in the `.3dm`, so another computer does not have it. A Rhino file without a name keeps its list only until the window closes.
+
 #### Windows program
 
 After you install or update CommaRh, start Rhino once. **uSectionDrawing** is then in the Start menu, and you can pin it to the taskbar. It opens `.3dm` and `.ifc` files and uses the CommaRh licence of this computer. Your model stays on the computer: the program opens no connection.

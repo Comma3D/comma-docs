@@ -43,4 +43,4 @@ Builds one continuous lofted surface set from many separate surfaces or breps th
 | CapResult | No, Yes (default No) | Caps planar holes of each result. |
 | ShowIsocurves | No, Yes (default No) | Shows isocurves on the result (wire density 1) or hides them. |
 
-uSmoothPolySrf uses the same workflow with different defaults.
+For corridor solids and decks made of flat faces, try uSmoothPolySrf first. It needs no direction curve.

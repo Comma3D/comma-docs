@@ -109,4 +109,4 @@ A formula that gives nothing, or fails, writes nothing; Preview says why.
 - `Import…` reads CSV or JSON and updates objects matched by Id. Compressed IFC GlobalIds (22 characters) are accepted too.
 - A JSON file downloaded from Model.html (`Attributes`) applies the class change: the `Rhino.Layer` value moves the object to that layer under the same Project::Site::Building::Storey. A key removed in Model.html is cleared on the object.
 
-The table reflects the model at the last Sync. Run Sync again after changing the model in Rhino.
+The table reflects the model at the last Sync. Run Sync again after changing the model in Rhino. The table empties when you open another file in the same Rhino window. Press Set before that: edits that were not Set are lost.
