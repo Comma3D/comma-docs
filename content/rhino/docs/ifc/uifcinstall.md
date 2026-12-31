@@ -16,7 +16,7 @@ CommaRh installs only the versions it was tested with. Each downloaded file is c
 #### Steps
 
 1. Run `uIfcInstall`. The modal dialog `Install IFC Dependencies` opens.
-2. Read the status list: `ifcopenshell`, `numpy`, `orjson` (optional, makes JSON handling 5 to 10 times faster) and `ifctester` (optional, only for `uIfcCheck`) with their versions and a check or cross.
+2. Read the status list: `ifcopenshell`, `numpy` and `ifctester` (optional, only for `uIfcCheck`) with their versions and a check or cross.
 3. Click `Install` (or `Reinstall`). The output text area shows the Python found, the source (PyPI or an offline folder) and the pip output.
 4. Wait until the status list updates. If `ifctester` fails, only `uIfcCheck` is affected.
 5. Click `Close` and restart Rhino.
@@ -28,7 +28,7 @@ CommaRh installs only the versions it was tested with. Each downloaded file is c
 | Install / Reinstall | Button | Installs the tested versions. `Reinstall` installs them again over the present ones. |
 | Close | Button | Closes the dialog. |
 
-ifcopenshell and numpy are required; orjson and ifctester are optional.
+ifcopenshell and numpy are required; ifctester is optional.
 
 #### Offline install
 

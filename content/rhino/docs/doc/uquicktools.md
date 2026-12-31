@@ -29,4 +29,4 @@ Shows a pop-up menu at the cursor with your favorite commands and macros. Click 
 | Macro item - Once | Run mode | Runs the script once with the current selection. |
 | Macro item - PerObject | Run mode | Runs the script for every selected object, one at a time (needs a selection). |
 
-PerObject macros need a selection; otherwise the command line says `uMacro: PerObject mode needs a selection.` After a run it reports how many objects the script ran on.
+PerObject macros need a selection; otherwise the command line says `uQuickTools: PerObject mode needs a selection.` After a run it reports how many objects the script ran on.

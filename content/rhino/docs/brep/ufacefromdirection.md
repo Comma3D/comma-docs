@@ -1,6 +1,6 @@
 ---
 title: uFaceFromDirection
-weight: 5
+weight: 6
 aliases:
   - /help/ufacefromdirection/
 ---

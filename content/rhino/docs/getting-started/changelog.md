@@ -9,6 +9,22 @@ Report a new problem on [Issues](https://github.com/Comma3D/comma-docs/issues?q=
 
 Short notes for Package Manager users.
 
+## [26.4.0] - 2026-12-30
+
+- New command uLoftBuild (Brep): builds members such as bridge girders along an alignment. Draw any section in the window or take curves from Rhino, hold it with constraints and dimensions, and give the values at stations. Click a dimension to change it. The member follows when its line changes.
+- New command uMacro (Drafting): edit one part with any Rhino command, then put the result on every equal copy, moved or turned. One Undo takes it all back.
+- New command uCablePath (Curve): draws smooth prestress cables through the points of your cut sections, placed at stations of a reference line, and keeps a minimum radius. It can shift couplers sideways, mirror the cables to the other side of the line, and write a coordinate table for Excel.
+- uIfcExport can run from a macro or script: type -uIfcExport (with a hyphen) and give the settings and the file name on the command line.
+- uIfcExport, IFC 4.3 bridge mode: checking tools no longer report a missing usage type for each bridge part.
+- uIfcImport and uIfcInstall no longer use the Python package orjson, which has a published security problem without a fix. Importing works as before. You do not have to run uIfcInstall again.
+- uIfcImport with the xBIM engine: models are now placed at the right coordinates. In files whose site has its own position, the whole model could land in the wrong place without a warning. If you imported such a file with xBIM before, import it again. The IfcOpenShell engine was not affected.
+- uIfcImport: repeated parts that become blocks stay in place in files with very large coordinates (UTM).
+- uLoftPro: you can draw the section standing on the rail, or in Front or Right view. Before, only a section drawn flat in Top view worked; a standing one gave a broken surface. Flat sections work as before.
+- uGap: Max is now the largest gap between the two objects, measured from the source to the nearest point of the target. Before, it was the distance between their far ends. Values you measured with Max in older versions can be too large.
+- The old hidden commands uDrawing, uOrient, uHatch2D and uHatch3D are removed. Use uSectionDrawing.
+- Safety: an old web page that no command used is removed from the plug-in, and the list of third-party components is complete.
+- License: uIfcImport, uNurbsPatch, uMeshPatch, uFindCreateBlock and the Object panel (uObject, uSelectSimilar) now need a license when the 45-day trial of the computer is over. During the trial and with a key nothing changes. A locked command tells you to run commaRegister.
+
 ## [26.3.1] - 2026-12-30
 
 - Attribute Manager: Rhino no longer closes when you open another file or delete objects while the window is open.

@@ -1,6 +1,6 @@
 ---
 title: uSmoothPolySrf
-weight: 4
+weight: 5
 aliases:
   - /help/usmoothpolysrf/
 ---

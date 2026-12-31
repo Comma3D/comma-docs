@@ -42,6 +42,20 @@ Exports the selected objects to an IFC file. The IFC type comes from object user
 
 IFC type is read from the object user text `IfcType` (or `IFC.Type`), then from a type token in the layer path, otherwise IfcBuildingElementProxy is used. Every IFC4 element class is written as itself (beams, railings, piles, fasteners).
 
+#### Command line
+
+`-uIfcExport` (with a hyphen) shows no dialog, for macros and scripts. Set the options, press Enter, then give the full path of the file. The folder must exist.
+
+| Option | Values |
+| --- | --- |
+| Engine | Python, Xbim |
+| Schema | IFC2X3, IFC4, IFC4X3 |
+| Meshing | RenderMesh, DetailMesh (with MaxAngle and MaxEdgeToSurface) |
+| BridgeMode | No, Yes (only with IFC4X3) |
+| OptimizeMesh, LayerGroups, ModelHtml, Report | No, Yes |
+
+Example: `_SelAll -uIfcExport _Schema=_IFC4X3 _BridgeMode=_Yes _Enter "C:\Project\Bridge.ifc"`
+
 #### Layers
 
 | Layer path | Spatial structure | `Rhino.Layer` property |
